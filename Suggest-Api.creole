@@ -5,7 +5,7 @@ A Suggest API that's compatible with the Freebase Suggest widget should have 2 e
 * {{{suggest}}}: translates some text that the user has typed, optionally constrained in some ways, to a ranked list of entities (this is very similar to a [[reconciliation service API|Reconciliation Service Api]] and can share the same implementation)
 * {{{flyout}}} : renders a small view of an entity
 
-See the original source code (http://code.google.com/p/freebase-suggest/) for an illustration of these two entry points. The dropdown list on the left is populated by the data returned from the {{{suggest}}} entry point, and the block on the right is rendered from the HTML returned by a call to the {{{flyout}}} entry point given the identifier corresponding to Francis Ford Coppola. The original documentation is available [[https://web.archive.org/web/20111126063817/http://www.freebase.com/docs/suggest|here]]
+See the original source code (http://code.google.com/p/freebase-suggest/) for an illustration of these two entry points. The dropdown list on the left is populated by the data returned from the {{{suggest}}} entry point, and the block on the right is rendered from the HTML returned by a call to the {{{flyout}}} entry point given the identifier corresponding to Francis Ford Coppola. The original documentation is available [[here|https://web.archive.org/web/20111126063817/http://www.freebase.com/docs/suggest]].
 
 For the {{{suggest}}} entry point, it is important to balance speed versus accuracy. The widget must respond in interactive time, meaning about 200 msec, for each change to the user's text input. At the same time, the ranked list of entities must seem quite relevant to what the user types.
 
